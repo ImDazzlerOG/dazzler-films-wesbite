@@ -61,7 +61,7 @@ const portfolioItems = [
   {
     title: "Live Shows",
     image: live,
-    link: "/live-show",
+    link: "/live-shows",
   },
   {
     title: "Product & Brand",
