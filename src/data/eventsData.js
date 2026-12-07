@@ -56,6 +56,7 @@ import reel2 from "../assets/images/events/reels/2.webp";
 import reel3 from "../assets/images/events/reels/3.webp";
 import reel4 from "../assets/images/events/reels/4.webp";
 import reel5 from "../assets/images/events/reels/5.webp";
+import reel6 from "../assets/images/events/reels/6.webp";
 
 
 
@@ -92,7 +93,14 @@ export const instagramReels = [
         id:5,
         thumbnail:reel5,
         url:"https://www.instagram.com/reel/DRPk4NpiBUp/",
-        title:"Event Reel 04",
+        title:"Event Reel 05",
+    },
+
+    {
+        id:6,
+        thumbnail:reel6,
+        url:"https://www.instagram.com/p/Dgkd6BQoPJH/",
+        title:"Event Reel 06",
     },
 
 ];
